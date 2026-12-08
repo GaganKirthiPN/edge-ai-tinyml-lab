@@ -1,0 +1,21 @@
+﻿# Edge AI Experiment Record
+
+- Experiment ID/date:
+- Engineering question:
+- Dataset and version:
+- Dataset card:
+- Code commit:
+- Environment and package versions:
+- Preprocessing:
+- Split strategy:
+- Baseline:
+- Model and parameters:
+- Evaluation metrics:
+- Error analysis:
+- Model size:
+- Target board and runtime:
+- Measured RAM/flash/latency:
+- Power measurement (if performed):
+- Reproduction steps:
+- Limitations:
+- Next experiment:

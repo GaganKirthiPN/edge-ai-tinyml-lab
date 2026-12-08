@@ -1,0 +1,23 @@
+﻿# Model Card
+
+- Model name/version:
+- Intended task:
+- Intended and out-of-scope use:
+- Dataset/version:
+- Dataset provenance/licence:
+- Label definition:
+- Train/validation/test split:
+- Input features and units:
+- Preprocessing:
+- Model architecture/algorithm:
+- Training framework/version:
+- Conversion/runtime version:
+- Quantisation method:
+- Model file size:
+- Target MCU/board:
+- Flash/RAM use:
+- Measured inference latency and conditions:
+- Evaluation metrics:
+- Failure modes and limitations:
+- Known bias / data gaps:
+- Reproduction command:
